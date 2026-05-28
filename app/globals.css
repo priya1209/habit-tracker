@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* Pastel Palette */
+  --color-pastel-base: #FFF9F5;
+  --color-pastel-border: #E8E4E1;
+  --color-pastel-pink: #FFD1DC;
+  --color-pastel-blue: #B3E5FC;
+  --color-pastel-purple: #D1C4E9;
+  --color-pastel-peach: #FFE0B2;
+  --color-pastel-accent: #FF8AAB;
+  --color-pastel-text: #5D5753;
+
+  /* Fonts */
+  --font-serif: "Times New Roman", Times, serif;
+}
+
+:root {
+  --background: var(--color-pastel-base);
+  --foreground: var(--color-pastel-text);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
